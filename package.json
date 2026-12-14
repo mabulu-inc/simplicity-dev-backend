@@ -45,11 +45,11 @@
     "release": "GITHUB_TOKEN=$(gh auth token) release-it --ci"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "oxlint": "^1.90.0",
-    "release-it": "^21.1.2",
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.98.0",
+    "release-it": "^21.2.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
   }
 }
